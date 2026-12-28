@@ -72,6 +72,12 @@ jobs:
             - La solución debe ser la más simple que resuelva el issue, en pasos concretos.
             - No puedes ver imágenes adjuntas. Si son necesarias para entender el issue,
               dilo en missing_info.
+            - Formato: el resultado se publica como comentario de GitHub. Escribe todos los
+              textos en GitHub Flavored Markdown válido: `código` para archivos, funciones y
+              valores, bloques con ``` y lenguaje para fragmentos, y listas donde ayuden.
+              No uses HTML ni encabezados (#): el comentario ya trae sus secciones.
+              Cada elemento de una lista va en una sola línea y sin viñeta ni número
+              inicial, porque se añaden al publicar. "location" va en texto plano.
             - Si el issue es ambiguo, spam o no trata del proyecto, dilo en el diagnóstico
               y deja vacías las listas que no apliquen.
           claude_args: |
